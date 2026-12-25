@@ -1,0 +1,25 @@
+# Kai Kunze
+
+> Professor at TU Clausthal, Germany, and head of the GEIST lab for human-computer interaction (HCI). Works on augmented humans, eyewear computing and wearable sensing.
+
+## Papers
+
+- [Publications](https://kaikunze.de/publications/): all papers, newest first, with DOI, PDF and BibTeX
+- [Publications as JSON](https://kaikunze.de/papers/publications.json): title, authors, venue, date, DOI, PDF, podcast episode and video for every paper
+- [Publications as BibTeX](https://kaikunze.de/papers/citations.bib)
+
+To cite a paper, use its DOI. The PDF is always at `https://kaikunze.de/papers/pdf/<BibTeX key>.pdf` where the list says there is one.
+
+## Podcast
+
+- [Read Me a Paper](https://kaikunze.de/podcast/): one paper in about six minutes; each episode page has the full transcript, chapters, DOI and PDF
+- [RSS feed](https://kaikunze.de/audio/feed.xml)
+
+The narration is an AI copy of Kai Kunze's own voice, and AI helped write the scripts from the full papers. Rely on the paper for facts and quotes.
+
+## Lab and profiles
+
+- [GEIST lab](https://geist.pro): people, projects and open positions
+- [YouTube channel](https://www.youtube.com/@geist.project): episodes, talks and paper videos
+- [Google Scholar](https://scholar.google.com/citations?user=aBBK-psAAAAJ)
+- [About Kai Kunze](https://kaikunze.de/about/)
