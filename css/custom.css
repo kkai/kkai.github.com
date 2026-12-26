@@ -108,3 +108,28 @@ article iframe[src*="vimeo"] {
 article a {
   overflow-wrap: anywhere;
 }
+
+/* Grey meta, footer and tag text dark enough to read (WCAG AA 4.5:1) */
+.post-preview .post-meta,
+.post-heading .post-meta,
+.page-meta,
+.blog-tags,
+.text-muted {
+  color: #595959;
+}
+
+.blog-tags a,
+.blog-tags a:hover {
+  color: #0066CC;
+}
+
+/* The legal links sit on the page background, below the footer */
+.legal-links a {
+  color: #0059B3;
+}
+
+/* Links inside a line of footer text need more than colour */
+.credits a,
+.legal-links a {
+  text-decoration: underline;
+}
